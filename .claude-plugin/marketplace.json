@@ -1,0 +1,7 @@
+{
+  "name": "ig-clips-automation",
+  "owner": { "name": "antalibatali" },
+  "plugins": [
+    { "name": "page-tool", "source": "./plugins/page-tool", "description": "Make vertical clips, captions and covers, and post reels to your Instagram page." }
+  ]
+}
